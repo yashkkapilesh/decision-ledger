@@ -1,0 +1,232 @@
+{
+  "candidates": [
+    {
+      "id": "1796119320.000100",
+      "title": "Drop saved cards on mobile web for v2 and revisit in Q1",
+      "statement": "Final call: we drop saved cards on mobile web for v2 and revisit in Q1.",
+      "confidence": 0.85,
+      "signals": [
+        "\"final call\"",
+        "3 agreeing replies and reactions"
+      ],
+      "date": "2026-12-01",
+      "time": "10:02",
+      "author": "PM",
+      "owner": "PM",
+      "deciders": [
+        "PM",
+        "EM",
+        "Design"
+      ],
+      "agreements": 3,
+      "context": [
+        {
+          "who": "PM",
+          "text": "Saved cards on mobile web (decision 12 is still open). Option A: keep saved cards on mobile web for v2. Option B: drop them for v2 and revisit in Q1. Thoughts? The estimate is in PAY-260."
+        },
+        {
+          "who": "EM",
+          "text": "B. Tokenisation on mobile web is about 3 sprints, and it would push the Adyen work."
+        },
+        {
+          "who": "Design",
+          "text": "B works for me if we keep the \"remember me\" toggle for addresses."
+        }
+      ],
+      "options": [
+        {
+          "text": "Keep saved cards on mobile web for v2",
+          "chosen": false
+        },
+        {
+          "text": "Drop them for v2 and revisit in Q1",
+          "chosen": true
+        }
+      ],
+      "links": [
+        "PAY-260"
+      ],
+      "related": {
+        "number": 12,
+        "kind": "resolves",
+        "title": "Saved cards on mobile web",
+        "score": 1
+      },
+      "source": "Slack #product-checkout, 2026-12-01 10:02 UTC",
+      "file": "examples/slack-export/product-checkout/2026-12-01.json",
+      "line": 0,
+      "channel": "product-checkout"
+    },
+    {
+      "id": "1796207400.000100",
+      "title": "Loqate for address autocomplete, starting in the UK and Ireland",
+      "statement": "Let's go with Loqate for address autocomplete, starting in the UK and Ireland.",
+      "confidence": 0.8,
+      "signals": [
+        "\"go with\"",
+        "2 agreeing replies and reactions"
+      ],
+      "date": "2026-12-02",
+      "time": "10:30",
+      "author": "PM",
+      "owner": "PM",
+      "deciders": [
+        "PM",
+        "Finance",
+        "Design"
+      ],
+      "agreements": 2,
+      "context": [
+        {
+          "who": "EM",
+          "text": "For address autocomplete, Loqate vs Google Places. Loqate is cheaper at our volume (quote in CHK-77), Google has better coverage outside Europe."
+        }
+      ],
+      "options": [
+        {
+          "text": "Loqate",
+          "chosen": true
+        },
+        {
+          "text": "Google Places",
+          "chosen": false
+        }
+      ],
+      "links": [
+        "CHK-77"
+      ],
+      "related": {
+        "number": 10,
+        "kind": "resolves",
+        "title": "Address autocomplete from a postal API",
+        "score": 0.5
+      },
+      "source": "Slack #product-checkout, 2026-12-02 10:30 UTC",
+      "file": "examples/slack-export/product-checkout/2026-12-02.json",
+      "line": 0,
+      "channel": "product-checkout"
+    },
+    {
+      "id": "1796230080.000100",
+      "title": "Apple Pay: 9 December launch for iOS Safari only",
+      "statement": "Apple Pay: we're going with a 9 December launch for iOS Safari only.",
+      "confidence": 0.75,
+      "signals": [
+        "\"go with\"",
+        "4 agreeing replies and reactions"
+      ],
+      "date": "2026-12-02",
+      "time": "16:48",
+      "author": "Head of Product",
+      "owner": "Head of Product",
+      "deciders": [
+        "Head of Product"
+      ],
+      "agreements": 4,
+      "context": [],
+      "options": [],
+      "links": [
+        "https://larkspur.example/docs/wallets-plan"
+      ],
+      "related": null,
+      "source": "Slack #product-checkout, 2026-12-02 16:48 UTC",
+      "file": "examples/slack-export/product-checkout/2026-12-02.json",
+      "line": 0,
+      "channel": "product-checkout"
+    },
+    {
+      "id": "1796288700.000100",
+      "title": "Payment retries stay at one attempt; no change to decision 9",
+      "statement": "Agreed in standup: payment retries stay at one attempt; no change to decision 9.",
+      "confidence": 0.6,
+      "signals": [
+        "\"agreed\""
+      ],
+      "date": "2026-12-03",
+      "time": "09:05",
+      "author": "EM",
+      "owner": "EM",
+      "deciders": [
+        "EM"
+      ],
+      "agreements": 0,
+      "context": [],
+      "options": [],
+      "links": [],
+      "related": {
+        "number": 9,
+        "kind": "reaffirms",
+        "title": "Retry a failed payment once",
+        "score": 1
+      },
+      "source": "Slack #product-checkout, 2026-12-03 09:05 UTC",
+      "file": "examples/slack-export/product-checkout/2026-12-03.json",
+      "line": 0,
+      "channel": "product-checkout"
+    },
+    {
+      "id": "1796310600.000100",
+      "title": "Show delivery estimates on the product page as a date range, not a single date",
+      "statement": "We decided to show delivery estimates on the product page as a date range, not a single date.",
+      "confidence": 0.9,
+      "signals": [
+        "\"we decided\"",
+        "3 agreeing replies and reactions"
+      ],
+      "date": "2026-12-03",
+      "time": "15:10",
+      "author": "PM",
+      "owner": "PM",
+      "deciders": [
+        "PM",
+        "Support"
+      ],
+      "agreements": 3,
+      "context": [],
+      "options": [],
+      "links": [
+        "EXP-14"
+      ],
+      "related": null,
+      "source": "Slack #product-checkout, 2026-12-03 15:10 UTC",
+      "file": "examples/slack-export/product-checkout/2026-12-03.json",
+      "line": 0,
+      "channel": "product-checkout"
+    }
+  ],
+  "rejected": [
+    {
+      "id": "1796116440.000100",
+      "text": "Saved cards on mobile web (decision 12 is still open).",
+      "confidence": 0,
+      "reason": "not decided yet"
+    },
+    {
+      "id": "1796124000.000100",
+      "text": "Should we decide on refunds as store credit before the holiday returns start?",
+      "confidence": 0,
+      "reason": "question"
+    },
+    {
+      "id": "1796124360.000100",
+      "text": "Not decided yet.",
+      "confidence": 0,
+      "reason": "not decided yet"
+    },
+    {
+      "id": "1796217300.000100",
+      "text": "I think we might move the promo code below the total on mobile too.",
+      "confidence": 0,
+      "reason": "hedged"
+    },
+    {
+      "id": "1796296920.000100",
+      "text": "Has anyone decided on the order confirmation email copy?",
+      "confidence": 0,
+      "reason": "question, not decided yet"
+    }
+  ],
+  "messages": 19,
+  "source": "examples/slack-export",
+  "kind": "slack"
+}

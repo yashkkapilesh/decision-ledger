@@ -1,0 +1,57 @@
+{
+  "name": "decision-ledger",
+  "version": "0.1.0",
+  "description": "Product decision records that don't vanish into Slack: detect decisions in chat exports and notes, draft PDRs into decisions/NNNN-title.md, then index, search, supersede and lint them. CLI + MCP server + Agent Skill.",
+  "type": "module",
+  "bin": {
+    "decision-ledger": "bin/decision-ledger.js"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skill/",
+    "slack/",
+    "examples/decisions/",
+    "examples/slack-export/",
+    "examples/meeting-notes.md",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "node scripts/lint.js",
+    "check": "npm run lint && npm test",
+    "examples": "node scripts/build-examples.js",
+    "demo": "node bin/decision-ledger.js demo"
+  },
+  "keywords": [
+    "decision-records",
+    "pdr",
+    "adr",
+    "product-management",
+    "slack",
+    "mcp",
+    "claude-code",
+    "decision-log",
+    "cli"
+  ],
+  "author": "yashkkapilesh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yashkkapilesh/decision-ledger.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yashkkapilesh/decision-ledger/issues"
+  },
+  "homepage": "https://github.com/yashkkapilesh/decision-ledger#readme"
+}

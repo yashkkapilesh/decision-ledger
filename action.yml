@@ -1,0 +1,45 @@
+name: 'decision-ledger'
+description: 'Lint product decision records: front matter, supersede chains, stale proposals, placeholders. SARIF output.'
+author: 'yashkkapilesh'
+branding:
+  icon: 'book'
+  color: 'red'
+inputs:
+  dir:
+    description: 'Ledger directory.'
+    required: false
+    default: 'decisions'
+  max-warnings:
+    description: 'Fail if warnings exceed this (empty = only errors fail).'
+    required: false
+    default: ''
+  sarif:
+    description: 'Write a SARIF file to this path.'
+    required: false
+    default: ''
+  index-check:
+    description: 'Fail if the README index in the ledger directory is out of date.'
+    required: false
+    default: 'true'
+runs:
+  using: 'composite'
+  steps:
+    - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+      with:
+        node-version: '22'
+    - name: Lint decisions
+      shell: bash
+      env:
+        DL: ${{ github.action_path }}/bin/decision-ledger.js
+        DIR: ${{ inputs.dir }}
+        MAXW: ${{ inputs.max-warnings }}
+        SARIF: ${{ inputs.sarif }}
+        IDX: ${{ inputs.index-check }}
+      run: |
+        set -euo pipefail
+        args=(lint --dir "$DIR" --no-color)
+        [[ -n "$MAXW" ]] && args+=(--max-warnings "$MAXW")
+        if [[ -n "$SARIF" ]]; then node "$DL" lint --dir "$DIR" --format sarif -o "$SARIF" || true; fi
+        node "$DL" lint --dir "$DIR" --format md >> "$GITHUB_STEP_SUMMARY" || true
+        [[ "$IDX" == "true" ]] && node "$DL" index --dir "$DIR" --check
+        node "$DL" "${args[@]}"

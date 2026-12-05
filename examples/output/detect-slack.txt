@@ -1,0 +1,37 @@
+decision-ledger  examples/slack-export
+
+5 decisions found in 19 messages
+
+  0.85  Drop saved cards on mobile web for v2 and revisit in Q1
+        1 Dec 10:02  PM  with EM, Design  PAY-260
+        "Final call: we drop saved cards on mobile web for v2 and revisit in
+        Q1."
+        resolves proposed 0012  Saved cards on mobile web
+
+  0.80  Loqate for address autocomplete, starting in the UK and Ireland
+        2 Dec 10:30  PM  with Finance, Design  CHK-77
+        "Let's go with Loqate for address autocomplete, starting in the UK and
+        Ireland."
+        resolves proposed 0010  Address autocomplete from a postal API
+
+  0.75  Apple Pay: 9 December launch for iOS Safari only
+        2 Dec 16:48  Head of Product  https://larkspur.example/docs/wallets-plan
+        "Apple Pay: we're going with a 9 December launch for iOS Safari only."
+
+  0.60  Payment retries stay at one attempt; no change to decision 9
+        3 Dec 09:05  EM
+        "Agreed in standup: payment retries stay at one attempt; no change to
+        decision 9."
+        reaffirms 0009  Retry a failed payment once
+
+  0.90  Show delivery estimates on the product page as a date range, not a sing…
+        3 Dec 15:10  PM  with Support  EXP-14
+        "We decided to show delivery estimates on the product page as a date
+        range, not a single date."
+
+Ruled out  5  talks about deciding, announces nothing
+  not decided yet           "Saved cards on mobile web (decision 12 is still op…
+  question                  "Should we decide on refunds as store credit before…
+  not decided yet           "Not decided yet."
+  hedged                    "I think we might move the promo code below the tot…
+  question, not decided y…  "Has anyone decided on the order confirmation email…

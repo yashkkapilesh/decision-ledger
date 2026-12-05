@@ -1,0 +1,568 @@
+{
+  "tool": "decision-ledger",
+  "version": "0.1.0",
+  "project": "Checkout",
+  "dir": "examples/decisions",
+  "today": "2026-12-05",
+  "finding": "4 decisions never left Slack",
+  "summary": {
+    "total": 15,
+    "inForce": 9,
+    "superseded": 3,
+    "proposed": 2,
+    "rejected": 1,
+    "deprecated": 0,
+    "first": "2026-03-12",
+    "last": "2026-11-28",
+    "medianLifespan": 119,
+    "byOwner": {
+      "PM": 3,
+      "EM": 2,
+      "Finance": 1,
+      "Dana Whitfield": 1,
+      "Design": 2
+    }
+  },
+  "entries": [
+    {
+      "no": "0001",
+      "date": "2026-03-12",
+      "title": "Stripe as the only payment processor",
+      "owner": "PM",
+      "status": "superseded",
+      "statusText": "Superseded by 0013",
+      "short": "By 0013",
+      "struck": true,
+      "problems": 0,
+      "note": "",
+      "file": "examples/decisions/0001-stripe-as-the-only-payment-processor.md"
+    },
+    {
+      "no": "0002",
+      "date": "2026-03-19",
+      "title": "Require an account before checkout",
+      "owner": "PM",
+      "status": "superseded",
+      "statusText": "Superseded by 0006",
+      "short": "By 0006",
+      "struck": true,
+      "problems": 1,
+      "note": "",
+      "file": "examples/decisions/0002-require-an-account-before-checkout.md"
+    },
+    {
+      "no": "0003",
+      "date": "2026-04-02",
+      "title": "Cards and PayPal only at launch",
+      "owner": "PM",
+      "status": "accepted",
+      "statusText": "In force",
+      "short": "In force",
+      "struck": false,
+      "problems": 0,
+      "note": "",
+      "file": "examples/decisions/0003-cards-and-paypal-only-at-launch.md"
+    },
+    {
+      "no": "0004",
+      "date": "2026-04-16",
+      "title": "Addresses live in the customer service",
+      "owner": "EM",
+      "status": "accepted",
+      "statusText": "In force",
+      "short": "In force",
+      "struck": false,
+      "problems": 0,
+      "note": "",
+      "file": "examples/decisions/0004-addresses-live-in-the-customer-service.md"
+    },
+    {
+      "no": "0005",
+      "date": "2026-05-07",
+      "title": "Multi-step checkout first",
+      "owner": "Design",
+      "status": "superseded",
+      "statusText": "Superseded by 0011",
+      "short": "By 0011",
+      "struck": true,
+      "problems": 0,
+      "note": "",
+      "file": "examples/decisions/0005-multi-step-checkout-first.md"
+    },
+    {
+      "no": "0006",
+      "date": "2026-05-28",
+      "title": "Allow guest checkout",
+      "owner": "PM",
+      "status": "accepted",
+      "statusText": "In force",
+      "short": "In force",
+      "struck": false,
+      "problems": 0,
+      "note": "",
+      "file": "examples/decisions/0006-allow-guest-checkout.md"
+    },
+    {
+      "no": "0007",
+      "date": "2026-06-11",
+      "title": "Tax-inclusive prices in the EU",
+      "owner": "Finance",
+      "status": "accepted",
+      "statusText": "In force",
+      "short": "In force",
+      "struck": false,
+      "problems": 0,
+      "note": "",
+      "file": "examples/decisions/0007-tax-inclusive-prices-in-the-eu.md"
+    },
+    {
+      "no": "0008",
+      "date": "2026-07-02",
+      "title": "No buy now, pay later in 2026",
+      "owner": "Dana Whitfield",
+      "status": "accepted",
+      "statusText": "In force",
+      "short": "In force",
+      "struck": false,
+      "problems": 1,
+      "note": "",
+      "file": "examples/decisions/0008-no-buy-now-pay-later-in-2026.md"
+    },
+    {
+      "no": "0009",
+      "date": "2026-07-23",
+      "title": "Retry a failed payment once",
+      "owner": "EM",
+      "status": "accepted",
+      "statusText": "In force",
+      "short": "In force",
+      "struck": false,
+      "problems": 1,
+      "note": "",
+      "file": "examples/decisions/0009-retry-a-failed-payment-once.md"
+    },
+    {
+      "no": "0010",
+      "date": "2026-08-13",
+      "title": "Address autocomplete from a postal API",
+      "owner": "PM",
+      "status": "proposed",
+      "statusText": "Proposed",
+      "short": "Proposed",
+      "struck": false,
+      "problems": 2,
+      "note": "114 days open",
+      "file": "examples/decisions/0010-address-autocomplete-from-a-postal-api.md"
+    },
+    {
+      "no": "0011",
+      "date": "2026-09-03",
+      "title": "One-page checkout behind a flag",
+      "owner": "Design",
+      "status": "accepted",
+      "statusText": "In force",
+      "short": "In force",
+      "struck": false,
+      "problems": 0,
+      "note": "",
+      "file": "examples/decisions/0011-one-page-checkout-behind-a-flag.md"
+    },
+    {
+      "no": "0012",
+      "date": "2026-10-01",
+      "title": "Saved cards on mobile web",
+      "owner": "PM",
+      "status": "proposed",
+      "statusText": "Proposed",
+      "short": "Proposed",
+      "struck": false,
+      "problems": 3,
+      "note": "65 days open",
+      "file": "examples/decisions/0012-saved-cards-on-mobile-web.md"
+    },
+    {
+      "no": "0013",
+      "date": "2026-11-03",
+      "title": "Add Adyen for EU card payments",
+      "owner": "PM",
+      "status": "accepted",
+      "statusText": "In force",
+      "short": "In force",
+      "struck": false,
+      "problems": 0,
+      "note": "",
+      "file": "examples/decisions/0013-add-adyen-for-eu-card-payments.md"
+    },
+    {
+      "no": "0014",
+      "date": "2026-11-20",
+      "title": "Accept crypto payments",
+      "owner": "PM",
+      "status": "rejected",
+      "statusText": "Rejected",
+      "short": "Rejected",
+      "struck": false,
+      "problems": 0,
+      "note": "",
+      "file": "examples/decisions/0014-accept-crypto-payments.md"
+    },
+    {
+      "no": "0015",
+      "date": "2026-11-28",
+      "title": "Coupon field moves to the order summary",
+      "owner": "Design",
+      "status": "accepted",
+      "statusText": "In force",
+      "short": "In force",
+      "struck": false,
+      "problems": 0,
+      "note": "",
+      "file": "examples/decisions/0015-coupon-field-moves-to-the-order-summary.md"
+    }
+  ],
+  "reversals": [
+    {
+      "from": 1,
+      "to": 13,
+      "days": 236
+    },
+    {
+      "from": 2,
+      "to": 6,
+      "days": 70
+    },
+    {
+      "from": 5,
+      "to": 11,
+      "days": 119
+    }
+  ],
+  "lint": {
+    "errors": 1,
+    "warnings": 7,
+    "clean": 10,
+    "total": 15,
+    "findings": [
+      {
+        "rule": "PDR010",
+        "name": "supersede-pairs",
+        "title": "Both sides of a reversal agree",
+        "severity": "error",
+        "file": "examples/decisions/0002-require-an-account-before-checkout.md",
+        "line": 4,
+        "number": 2,
+        "message": "Marked superseded, but superseded_by is empty (0006 says it replaces this one).",
+        "fix": "Add superseded_by: 6, or run decision-ledger supersede 2 --by 6."
+      },
+      {
+        "rule": "PDR008",
+        "name": "owner-role",
+        "title": "Owner is a role",
+        "severity": "warning",
+        "file": "examples/decisions/0008-no-buy-now-pay-later-in-2026.md",
+        "line": 6,
+        "number": 8,
+        "message": "The owner field holds a person's name, not a role.",
+        "fix": "Replace it with the accountable role (e.g. Head of Product). People change teams; roles stay."
+      },
+      {
+        "rule": "PDR007",
+        "name": "options",
+        "title": "Alternatives recorded",
+        "severity": "warning",
+        "file": "examples/decisions/0009-retry-a-failed-payment-once.md",
+        "line": 18,
+        "number": 9,
+        "message": "Only one option is listed, so nobody can see what was turned down.",
+        "fix": "List the alternatives that were on the table (doing nothing counts) and bold the chosen one."
+      },
+      {
+        "rule": "PDR011",
+        "name": "stale-proposal",
+        "title": "No stale proposals",
+        "severity": "warning",
+        "file": "examples/decisions/0010-address-autocomplete-from-a-postal-api.md",
+        "line": 4,
+        "number": 10,
+        "message": "Proposed 114 days ago and still waiting for a call.",
+        "fix": "Decide it (accepted or rejected), or say in the record what is blocking it."
+      },
+      {
+        "rule": "PDR012",
+        "name": "placeholder",
+        "title": "No placeholders in the decision",
+        "severity": "warning",
+        "file": "examples/decisions/0010-address-autocomplete-from-a-postal-api.md",
+        "line": 23,
+        "number": 10,
+        "message": "The decision says \"to be chosen\", so nothing has been decided yet.",
+        "fix": "Write the decision once it is made, or keep the status as proposed and note what it waits on."
+      },
+      {
+        "rule": "PDR011",
+        "name": "stale-proposal",
+        "title": "No stale proposals",
+        "severity": "warning",
+        "file": "examples/decisions/0012-saved-cards-on-mobile-web.md",
+        "line": 4,
+        "number": 12,
+        "message": "Proposed 65 days ago and still waiting for a call.",
+        "fix": "Decide it (accepted or rejected), or say in the record what is blocking it."
+      },
+      {
+        "rule": "PDR012",
+        "name": "placeholder",
+        "title": "No placeholders in the decision",
+        "severity": "warning",
+        "file": "examples/decisions/0012-saved-cards-on-mobile-web.md",
+        "line": 22,
+        "number": 12,
+        "message": "The decision says \"TBD\", so nothing has been decided yet.",
+        "fix": "Write the decision once it is made, or keep the status as proposed and note what it waits on."
+      },
+      {
+        "rule": "PDR013",
+        "name": "consequences",
+        "title": "Consequences written",
+        "severity": "warning",
+        "file": "examples/decisions/0012-saved-cards-on-mobile-web.md",
+        "line": 26,
+        "number": 12,
+        "message": "## Consequences is empty.",
+        "fix": "Say what changes, who is affected and what trade-off you accepted."
+      }
+    ]
+  },
+  "detection": {
+    "candidates": [
+      {
+        "id": "1796119320.000100",
+        "title": "Drop saved cards on mobile web for v2 and revisit in Q1",
+        "statement": "Final call: we drop saved cards on mobile web for v2 and revisit in Q1.",
+        "confidence": 0.85,
+        "signals": [
+          "\"final call\"",
+          "3 agreeing replies and reactions"
+        ],
+        "date": "2026-12-01",
+        "time": "10:02",
+        "author": "PM",
+        "owner": "PM",
+        "deciders": [
+          "PM",
+          "EM",
+          "Design"
+        ],
+        "agreements": 3,
+        "context": [
+          {
+            "who": "PM",
+            "text": "Saved cards on mobile web (decision 12 is still open). Option A: keep saved cards on mobile web for v2. Option B: drop them for v2 and revisit in Q1. Thoughts? The estimate is in PAY-260."
+          },
+          {
+            "who": "EM",
+            "text": "B. Tokenisation on mobile web is about 3 sprints, and it would push the Adyen work."
+          },
+          {
+            "who": "Design",
+            "text": "B works for me if we keep the \"remember me\" toggle for addresses."
+          }
+        ],
+        "options": [
+          {
+            "text": "Keep saved cards on mobile web for v2",
+            "chosen": false
+          },
+          {
+            "text": "Drop them for v2 and revisit in Q1",
+            "chosen": true
+          }
+        ],
+        "links": [
+          "PAY-260"
+        ],
+        "related": {
+          "number": 12,
+          "kind": "resolves",
+          "title": "Saved cards on mobile web",
+          "score": 1
+        },
+        "source": "Slack #product-checkout, 2026-12-01 10:02 UTC",
+        "file": "examples/slack-export/product-checkout/2026-12-01.json",
+        "line": 0,
+        "channel": "product-checkout"
+      },
+      {
+        "id": "1796207400.000100",
+        "title": "Loqate for address autocomplete, starting in the UK and Ireland",
+        "statement": "Let's go with Loqate for address autocomplete, starting in the UK and Ireland.",
+        "confidence": 0.8,
+        "signals": [
+          "\"go with\"",
+          "2 agreeing replies and reactions"
+        ],
+        "date": "2026-12-02",
+        "time": "10:30",
+        "author": "PM",
+        "owner": "PM",
+        "deciders": [
+          "PM",
+          "Finance",
+          "Design"
+        ],
+        "agreements": 2,
+        "context": [
+          {
+            "who": "EM",
+            "text": "For address autocomplete, Loqate vs Google Places. Loqate is cheaper at our volume (quote in CHK-77), Google has better coverage outside Europe."
+          }
+        ],
+        "options": [
+          {
+            "text": "Loqate",
+            "chosen": true
+          },
+          {
+            "text": "Google Places",
+            "chosen": false
+          }
+        ],
+        "links": [
+          "CHK-77"
+        ],
+        "related": {
+          "number": 10,
+          "kind": "resolves",
+          "title": "Address autocomplete from a postal API",
+          "score": 0.5
+        },
+        "source": "Slack #product-checkout, 2026-12-02 10:30 UTC",
+        "file": "examples/slack-export/product-checkout/2026-12-02.json",
+        "line": 0,
+        "channel": "product-checkout"
+      },
+      {
+        "id": "1796230080.000100",
+        "title": "Apple Pay: 9 December launch for iOS Safari only",
+        "statement": "Apple Pay: we're going with a 9 December launch for iOS Safari only.",
+        "confidence": 0.75,
+        "signals": [
+          "\"go with\"",
+          "4 agreeing replies and reactions"
+        ],
+        "date": "2026-12-02",
+        "time": "16:48",
+        "author": "Head of Product",
+        "owner": "Head of Product",
+        "deciders": [
+          "Head of Product"
+        ],
+        "agreements": 4,
+        "context": [],
+        "options": [],
+        "links": [
+          "https://larkspur.example/docs/wallets-plan"
+        ],
+        "related": null,
+        "source": "Slack #product-checkout, 2026-12-02 16:48 UTC",
+        "file": "examples/slack-export/product-checkout/2026-12-02.json",
+        "line": 0,
+        "channel": "product-checkout"
+      },
+      {
+        "id": "1796288700.000100",
+        "title": "Payment retries stay at one attempt; no change to decision 9",
+        "statement": "Agreed in standup: payment retries stay at one attempt; no change to decision 9.",
+        "confidence": 0.6,
+        "signals": [
+          "\"agreed\""
+        ],
+        "date": "2026-12-03",
+        "time": "09:05",
+        "author": "EM",
+        "owner": "EM",
+        "deciders": [
+          "EM"
+        ],
+        "agreements": 0,
+        "context": [],
+        "options": [],
+        "links": [],
+        "related": {
+          "number": 9,
+          "kind": "reaffirms",
+          "title": "Retry a failed payment once",
+          "score": 1
+        },
+        "source": "Slack #product-checkout, 2026-12-03 09:05 UTC",
+        "file": "examples/slack-export/product-checkout/2026-12-03.json",
+        "line": 0,
+        "channel": "product-checkout"
+      },
+      {
+        "id": "1796310600.000100",
+        "title": "Show delivery estimates on the product page as a date range, not a single date",
+        "statement": "We decided to show delivery estimates on the product page as a date range, not a single date.",
+        "confidence": 0.9,
+        "signals": [
+          "\"we decided\"",
+          "3 agreeing replies and reactions"
+        ],
+        "date": "2026-12-03",
+        "time": "15:10",
+        "author": "PM",
+        "owner": "PM",
+        "deciders": [
+          "PM",
+          "Support"
+        ],
+        "agreements": 3,
+        "context": [],
+        "options": [],
+        "links": [
+          "EXP-14"
+        ],
+        "related": null,
+        "source": "Slack #product-checkout, 2026-12-03 15:10 UTC",
+        "file": "examples/slack-export/product-checkout/2026-12-03.json",
+        "line": 0,
+        "channel": "product-checkout"
+      }
+    ],
+    "rejected": [
+      {
+        "id": "1796116440.000100",
+        "text": "Saved cards on mobile web (decision 12 is still open).",
+        "confidence": 0,
+        "reason": "not decided yet"
+      },
+      {
+        "id": "1796124000.000100",
+        "text": "Should we decide on refunds as store credit before the holiday returns start?",
+        "confidence": 0,
+        "reason": "question"
+      },
+      {
+        "id": "1796124360.000100",
+        "text": "Not decided yet.",
+        "confidence": 0,
+        "reason": "not decided yet"
+      },
+      {
+        "id": "1796217300.000100",
+        "text": "I think we might move the promo code below the total on mobile too.",
+        "confidence": 0,
+        "reason": "hedged"
+      },
+      {
+        "id": "1796296920.000100",
+        "text": "Has anyone decided on the order confirmation email copy?",
+        "confidence": 0,
+        "reason": "question, not decided yet"
+      }
+    ],
+    "messages": 19,
+    "source": "examples/slack-export",
+    "kind": "slack"
+  }
+}

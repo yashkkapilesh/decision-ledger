@@ -1,0 +1,51 @@
+[
+  {
+    "type": "message",
+    "user": "U02MARCO",
+    "text": "For address autocomplete, Loqate vs Google Places. Loqate is cheaper at our volume (quote in CHK-77), Google has better coverage outside Europe.",
+    "ts": "1796206320.000100"
+  },
+  {
+    "type": "message",
+    "user": "U01PRIYA",
+    "text": "Let's go with Loqate for address autocomplete, starting in the UK and Ireland.",
+    "ts": "1796207400.000100",
+    "thread_ts": "1796206320.000100",
+    "parent_user_id": "U01PRIYA"
+  },
+  {
+    "type": "message",
+    "user": "U04SAM",
+    "text": "Agreed.",
+    "ts": "1796207640.000100",
+    "thread_ts": "1796206320.000100",
+    "parent_user_id": "U01PRIYA"
+  },
+  {
+    "type": "message",
+    "user": "U03AIKO",
+    "text": "+1",
+    "ts": "1796208060.000100",
+    "thread_ts": "1796206320.000100",
+    "parent_user_id": "U01PRIYA"
+  },
+  {
+    "type": "message",
+    "user": "U03AIKO",
+    "text": "I think we might move the promo code below the total on mobile too.",
+    "ts": "1796217300.000100"
+  },
+  {
+    "type": "message",
+    "user": "U05LENA",
+    "text": "Apple Pay: we're going with a 9 December launch for iOS Safari only. Google Pay waits until January. <https://larkspur.example/docs/wallets-plan|Wallets plan>",
+    "ts": "1796230080.000100",
+    "reactions": [
+      {
+        "name": "+1",
+        "count": 4,
+        "users": []
+      }
+    ]
+  }
+]

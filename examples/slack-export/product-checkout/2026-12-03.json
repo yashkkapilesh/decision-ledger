@@ -1,0 +1,43 @@
+[
+  {
+    "type": "message",
+    "user": "U02MARCO",
+    "text": "Agreed in standup: payment retries stay at one attempt; no change to decision 9.",
+    "ts": "1796288700.000100"
+  },
+  {
+    "type": "message",
+    "user": "U01PRIYA",
+    "text": "Has anyone decided on the order confirmation email copy?",
+    "ts": "1796296920.000100"
+  },
+  {
+    "type": "message",
+    "user": "U07INES",
+    "text": "Not that I know of.",
+    "ts": "1796298000.000100",
+    "thread_ts": "1796296920.000100",
+    "parent_user_id": "U01PRIYA"
+  },
+  {
+    "type": "message",
+    "user": "U01PRIYA",
+    "text": "We decided to show delivery estimates on the product page as a date range, not a single date. EXP-14 showed fewer \"where is my order\" tickets with ranges.",
+    "ts": "1796310600.000100",
+    "reactions": [
+      {
+        "name": "+1",
+        "count": 2,
+        "users": []
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U06TOM",
+    "text": "Works for me, support will update the macros.",
+    "ts": "1796311080.000100",
+    "thread_ts": "1796310600.000100",
+    "parent_user_id": "U01PRIYA"
+  }
+]

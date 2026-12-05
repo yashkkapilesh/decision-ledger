@@ -1,0 +1,41 @@
+decision-ledger  Checkout  examples/decisions
+
+4 decisions never left Slack
+The ledger holds 15 decisions since 12 Mar: 9 in force, 3 reversed after 119
+days on the median. 4 more were made in Slack and never written down. Each one
+is drafted below, ready to file.
+
+  No.    Date    Decision                       Owner         Status
+  0001   12 Mar  Stripe as the only payment p…  PM            Superseded by 0013
+! 0002   19 Mar  Require an account before ch…  PM            Superseded by 0006
+  0003   2 Apr   Cards and PayPal only at lau…  PM            In force
+  0004   16 Apr  Addresses live in the custom…  EM            In force
+  0005   7 May   Multi-step checkout first      Design        Superseded by 0011
+  0006   28 May  Allow guest checkout           PM            In force
+  0007   11 Jun  Tax-inclusive prices in the…   Finance       In force
+! 0008   2 Jul   No buy now, pay later in 2026  Dana Whitfi…  In force
+! 0009   23 Jul  Retry a failed payment once    EM            In force
+! 0010   13 Aug  Address autocomplete from a…   PM            Proposed
+  0011   3 Sep   One-page checkout behind a f…  Design        In force
+! 0012   1 Oct   Saved cards on mobile web      PM            Proposed
+  0013   3 Nov   Add Adyen for EU card paymen…  PM            In force
+  0014   20 Nov  Accept crypto payments         PM            Rejected
+  0015   28 Nov  Coupon field moves to the or…  Design        In force
+
+  Found in Slack, not yet recorded
+  draft  1 Dec   Drop saved cards on mobile w…  PM            resolves 0012
+  draft  2 Dec   Loqate for address autocompl…  PM            resolves 0010
+  draft  2 Dec   Apple Pay: 9 December launch…  Head of Pro…  not recorded
+  draft  3 Dec   Show delivery estimates on t…  PM            not recorded
+
+Hygiene  1 error, 7 warnings  10 of 15 entries clean, ! marks the rest
+  0002  PDR010  Marked superseded, but superseded_by is empty (0006 says it
+                replaces this one).
+  0008  PDR008  The owner field holds a person's name, not a role.
+  0009  PDR007  Only one option is listed, so nobody can see what was turned
+                down.
+  0010  PDR011  Proposed 114 days ago and still waiting for a call.
+  0010  PDR012  The decision says "to be chosen", so nothing has been decided
+                yet.
+  0012  PDR011  Proposed 65 days ago and still waiting for a call.
+  …and 2 more. Run decision-ledger lint for all of them.

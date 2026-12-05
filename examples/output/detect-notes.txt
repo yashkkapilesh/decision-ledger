@@ -1,0 +1,16 @@
+decision-ledger  examples/meeting-notes.md
+
+2 decisions found in 11 messages
+
+  0.70  Launch wallets one at a time, Apple Pay first
+        26 Nov  Unassigned
+        "Decision: launch wallets one at a time, Apple Pay first."
+
+  0.70  Coupon field collapses into an "Add a code" link in the order summary
+        26 Nov  Unassigned  UX-70
+        "Agreed: the coupon field collapses into an "Add a code" link in the
+        order summary."
+        already recorded as 0015  Coupon field moves to the order summary
+
+Ruled out  1  talks about deciding, announces nothing
+  no decision phrase        "We could launch both together in January."

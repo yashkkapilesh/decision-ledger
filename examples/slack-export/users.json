@@ -1,0 +1,72 @@
+[
+  {
+    "id": "U01PRIYA",
+    "name": "priya",
+    "real_name": "Priya Raman",
+    "profile": {
+      "real_name": "Priya Raman",
+      "display_name": "priya",
+      "title": "Product Manager"
+    }
+  },
+  {
+    "id": "U02MARCO",
+    "name": "marco",
+    "real_name": "Marco Bellini",
+    "profile": {
+      "real_name": "Marco Bellini",
+      "display_name": "marco",
+      "title": "Engineering Manager"
+    }
+  },
+  {
+    "id": "U03AIKO",
+    "name": "aiko",
+    "real_name": "Aiko Tanaka",
+    "profile": {
+      "real_name": "Aiko Tanaka",
+      "display_name": "aiko",
+      "title": "Product Designer"
+    }
+  },
+  {
+    "id": "U04SAM",
+    "name": "sam",
+    "real_name": "Sam Okafor",
+    "profile": {
+      "real_name": "Sam Okafor",
+      "display_name": "sam",
+      "title": "Finance Lead"
+    }
+  },
+  {
+    "id": "U05LENA",
+    "name": "lena",
+    "real_name": "Lena Fischer",
+    "profile": {
+      "real_name": "Lena Fischer",
+      "display_name": "lena",
+      "title": "Head of Product"
+    }
+  },
+  {
+    "id": "U06TOM",
+    "name": "tom",
+    "real_name": "Tom Reyes",
+    "profile": {
+      "real_name": "Tom Reyes",
+      "display_name": "tom",
+      "title": "Support Lead"
+    }
+  },
+  {
+    "id": "U07INES",
+    "name": "ines",
+    "real_name": "Ines Duarte",
+    "profile": {
+      "real_name": "Ines Duarte",
+      "display_name": "ines",
+      "title": "QA Engineer"
+    }
+  }
+]

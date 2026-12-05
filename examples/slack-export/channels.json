@@ -1,0 +1,10 @@
+[
+  {
+    "id": "C0CHECKOUT",
+    "name": "product-checkout",
+    "created": 1764547200,
+    "purpose": {
+      "value": "Checkout squad: decisions, questions, launches"
+    }
+  }
+]

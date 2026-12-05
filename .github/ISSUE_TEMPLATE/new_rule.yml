@@ -1,0 +1,36 @@
+name: New lint rule or decision signal
+description: Propose a ledger check, or a phrase that should (or should not) count as a decision
+labels: [rule]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [Lint rule (PDR0xx), Positive decision signal, Negative signal]
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What goes wrong without it?
+    validations:
+      required: true
+  - type: textarea
+    id: positive
+    attributes:
+      label: Examples that SHOULD match
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: negative
+    attributes:
+      label: Examples that should NOT match
+      render: markdown
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Default severity (lint rules)
+      options: [error, warning, n/a]

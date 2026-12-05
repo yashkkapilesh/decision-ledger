@@ -1,0 +1,340 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "decision-ledger",
+          "version": "0.1.0",
+          "informationUri": "https://github.com/yashkkapilesh/decision-ledger",
+          "rules": [
+            {
+              "id": "PDR001",
+              "name": "front-matter",
+              "shortDescription": {
+                "text": "Front matter"
+              },
+              "fullDescription": {
+                "text": "Every decision file starts with readable YAML front matter between --- lines."
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "PDR002",
+              "name": "required-fields",
+              "shortDescription": {
+                "text": "Required fields"
+              },
+              "fullDescription": {
+                "text": "The id, title, status and date fields are present."
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "PDR003",
+              "name": "status",
+              "shortDescription": {
+                "text": "Known status"
+              },
+              "fullDescription": {
+                "text": "status is one of proposed, accepted, superseded, deprecated, rejected."
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "PDR004",
+              "name": "date",
+              "shortDescription": {
+                "text": "Valid date"
+              },
+              "fullDescription": {
+                "text": "The date is a real calendar date in YYYY-MM-DD form and not in the future."
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "PDR005",
+              "name": "numbering",
+              "shortDescription": {
+                "text": "Unique numbering"
+              },
+              "fullDescription": {
+                "text": "Each decision has a unique number that matches its NNNN- file name prefix."
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "PDR006",
+              "name": "sections",
+              "shortDescription": {
+                "text": "Context and decision written"
+              },
+              "fullDescription": {
+                "text": "The record has a non-empty ## Context and ## Decision section."
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "PDR007",
+              "name": "options",
+              "shortDescription": {
+                "text": "Alternatives recorded"
+              },
+              "fullDescription": {
+                "text": "At least two options are listed, so a later reader knows what was turned down."
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "PDR008",
+              "name": "owner-role",
+              "shortDescription": {
+                "text": "Owner is a role"
+              },
+              "fullDescription": {
+                "text": "The owner field names the accountable role (PM, EM, Design), not a person, so the record survives team changes."
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "PDR009",
+              "name": "supersede-links",
+              "shortDescription": {
+                "text": "Supersede links resolve"
+              },
+              "fullDescription": {
+                "text": "The supersedes and superseded_by fields point at decisions that exist."
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "PDR010",
+              "name": "supersede-pairs",
+              "shortDescription": {
+                "text": "Both sides of a reversal agree"
+              },
+              "fullDescription": {
+                "text": "A superseded decision names its successor, and the successor lists it under supersedes."
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "PDR011",
+              "name": "stale-proposal",
+              "shortDescription": {
+                "text": "No stale proposals"
+              },
+              "fullDescription": {
+                "text": "A proposed decision older than the stale limit (30 days by default) still needs a call."
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "PDR012",
+              "name": "placeholder",
+              "shortDescription": {
+                "text": "No placeholders in the decision"
+              },
+              "fullDescription": {
+                "text": "The decision section does not contain TBD, TODO, ??? or \"to be decided\"."
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "PDR013",
+              "name": "consequences",
+              "shortDescription": {
+                "text": "Consequences written"
+              },
+              "fullDescription": {
+                "text": "Accepted decisions say what changes because of them and what cost was accepted."
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "PDR010",
+          "level": "error",
+          "message": {
+            "text": "Marked superseded, but superseded_by is empty (0006 says it replaces this one). Fix: Add superseded_by: 6, or run decision-ledger supersede 2 --by 6."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/decisions/0002-require-an-account-before-checkout.md"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "PDR008",
+          "level": "warning",
+          "message": {
+            "text": "The owner field holds a person's name, not a role. Fix: Replace it with the accountable role (e.g. Head of Product). People change teams; roles stay."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/decisions/0008-no-buy-now-pay-later-in-2026.md"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "PDR007",
+          "level": "warning",
+          "message": {
+            "text": "Only one option is listed, so nobody can see what was turned down. Fix: List the alternatives that were on the table (doing nothing counts) and bold the chosen one."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/decisions/0009-retry-a-failed-payment-once.md"
+                },
+                "region": {
+                  "startLine": 18
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "PDR011",
+          "level": "warning",
+          "message": {
+            "text": "Proposed 114 days ago and still waiting for a call. Fix: Decide it (accepted or rejected), or say in the record what is blocking it."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/decisions/0010-address-autocomplete-from-a-postal-api.md"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "PDR012",
+          "level": "warning",
+          "message": {
+            "text": "The decision says \"to be chosen\", so nothing has been decided yet. Fix: Write the decision once it is made, or keep the status as proposed and note what it waits on."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/decisions/0010-address-autocomplete-from-a-postal-api.md"
+                },
+                "region": {
+                  "startLine": 23
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "PDR011",
+          "level": "warning",
+          "message": {
+            "text": "Proposed 65 days ago and still waiting for a call. Fix: Decide it (accepted or rejected), or say in the record what is blocking it."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/decisions/0012-saved-cards-on-mobile-web.md"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "PDR012",
+          "level": "warning",
+          "message": {
+            "text": "The decision says \"TBD\", so nothing has been decided yet. Fix: Write the decision once it is made, or keep the status as proposed and note what it waits on."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/decisions/0012-saved-cards-on-mobile-web.md"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "PDR013",
+          "level": "warning",
+          "message": {
+            "text": "## Consequences is empty. Fix: Say what changes, who is affected and what trade-off you accepted."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/decisions/0012-saved-cards-on-mobile-web.md"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "type": "message",
+    "user": "U07INES",
+    "text": "<!channel> staging is back up after the deploy, carry on testing the one-page flow.",
+    "ts": "1796115480.000100"
+  },
+  {
+    "type": "message",
+    "user": "U01PRIYA",
+    "text": "Saved cards on mobile web (decision 12 is still open). Option A: keep saved cards on mobile web for v2. Option B: drop them for v2 and revisit in Q1. Thoughts? The estimate is in PAY-260.",
+    "ts": "1796116440.000100",
+    "reply_count": 3
+  },
+  {
+    "type": "message",
+    "user": "U02MARCO",
+    "text": "B. Tokenisation on mobile web is about 3 sprints, and it would push the Adyen work.",
+    "ts": "1796117460.000100",
+    "thread_ts": "1796116440.000100",
+    "parent_user_id": "U01PRIYA"
+  },
+  {
+    "type": "message",
+    "user": "U03AIKO",
+    "text": "B works for me if we keep the \"remember me\" toggle for addresses.",
+    "ts": "1796118000.000100",
+    "thread_ts": "1796116440.000100",
+    "parent_user_id": "U01PRIYA"
+  },
+  {
+    "type": "message",
+    "user": "U01PRIYA",
+    "text": "Final call: we drop saved cards on mobile web for v2 and revisit in Q1. Logging it.",
+    "ts": "1796119320.000100",
+    "thread_ts": "1796116440.000100",
+    "parent_user_id": "U01PRIYA",
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "count": 3,
+        "users": []
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U06TOM",
+    "text": "Should we decide on refunds as store credit before the holiday returns start?",
+    "ts": "1796124000.000100"
+  },
+  {
+    "type": "message",
+    "user": "U01PRIYA",
+    "text": "Not decided yet. Let's discuss on Thursday with <@U04SAM>.",
+    "ts": "1796124360.000100",
+    "thread_ts": "1796124000.000100",
+    "parent_user_id": "U01PRIYA"
+  },
+  {
+    "type": "message",
+    "user": "U04SAM",
+    "text": "Heads up: Adyen settlement reports land in the finance inbox, ap@larkspur.example. Call me on +44 20 7946 0958 if the totals look off.",
+    "ts": "1796133900.000100"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "decision-ledger",
+  "description": "Product decisions vanish into Slack. decision-ledger finds them (\"we decided\", \"let's go with\", \"final call\") in Slack exports and notes, drafts decision records into decisions/NNNN-title.md, and indexes, searches, supersedes and lints the ledger. CLI, MCP server, Agent Skill. Local, deterministic, zero deps.",
+  "topics": ["product-management", "decision-records", "adr", "slack", "mcp-server", "claude-code", "cli", "nodejs", "documentation", "product-ops", "decision-log", "linter"],
+  "homepage": ""
+}

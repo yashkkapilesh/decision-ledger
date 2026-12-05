@@ -1,0 +1,28 @@
+name: Bug report
+description: Something went wrong (missed or false decision, bad draft, lint false positive, crash)
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the command you ran and the output.
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Minimal input
+      description: The smallest message, notes excerpt or PDR that reproduces it. Run it through --redact and remove anything confidential first.
+      render: markdown
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: version
+    attributes:
+      label: decision-ledger version and Node version
+      placeholder: "decision-ledger 0.1.0, node 22.x, macOS"
+    validations:
+      required: true
