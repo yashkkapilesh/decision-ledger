@@ -1,3 +1,4 @@
+import { enhanceHtml } from './presentation.js';
 // Self-contained, XSS-safe HTML report drawn as a bound ledger book.
 import { esc, num, pl, prettyDate } from '../util.js';
 import { VERSION } from '../version.js';
@@ -127,7 +128,7 @@ function vars(t) {
  * Self-contained HTML report.
  * @param {Report} rep
  */
-export function toHtml(rep) {
+function raw_toHtml(rep) {
   const figs = rep.figures.map((f, i) => `<div class="fig${i === 0 ? ' hero' : ''}"><b>${esc(f.value)}</b><span>${esc(f.label)}</span></div>`).join('');
   return `<!DOCTYPE html>
 <html lang="en">
@@ -321,3 +322,5 @@ ${ownersBlock(rep)}
 </html>
 `;
 }
+
+export function toHtml(...args) { return enhanceHtml(raw_toHtml(...args)); }

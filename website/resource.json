@@ -1,0 +1,17 @@
+{
+  "id": "decision-ledger",
+  "title": "Decision Ledger",
+  "category": "stakeholder-communication",
+  "summary": "Keep product decisions from disappearing into chat.",
+  "useCase": "Detect product decisions in Slack exports and meeting notes, draft versioned decision records, then search, supersede and lint the ledger.",
+  "output": "Decision records, draft captures, reversals and hygiene findings, HTML/JSON/Markdown/SARIF and MCP access.",
+  "platform": "Node CLI + MCP server",
+  "type": "tool",
+  "rank": -63,
+  "helpers": [],
+  "image": "assets/tools/decision-ledger-900.webp",
+  "imageAlt": "Conceptual editorial cover for Decision Ledger.",
+  "repository": "https://github.com/yashkkapilesh/decision-ledger",
+  "download": "downloads/tools/decision-ledger-source.zip",
+  "page": "resources/decision-ledger.html"
+}
